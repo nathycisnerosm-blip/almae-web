@@ -1,0 +1,91 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Marfil", "color": "#FBF8F3" },
+				{ "slug": "contrast", "name": "Tinta", "color": "#2E2925" },
+				{ "slug": "accent-1", "name": "Dorado", "color": "#A8834A" },
+				{ "slug": "accent-2", "name": "Lavanda", "color": "#6F5A96" },
+				{ "slug": "accent-3", "name": "Salvia", "color": "#5E7A5B" },
+				{ "slug": "accent-4", "name": "Gris cálido", "color": "#6B625A" },
+				{ "slug": "accent-5", "name": "Crema", "color": "#F3ECE1" },
+				{ "slug": "accent-6", "name": "Arena", "color": "#E6DCCB" }
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"name": "Cormorant Garamond",
+					"slug": "cormorant",
+					"fontFamily": "\"Cormorant Garamond\", Georgia, serif",
+					"fontFace": [
+						{ "fontFamily": "Cormorant Garamond", "fontStyle": "normal", "fontWeight": "400", "fontDisplay": "swap", "src": [ "file:./assets/fonts/cormorant-garamond-latin-400-normal.woff2" ] },
+						{ "fontFamily": "Cormorant Garamond", "fontStyle": "normal", "fontWeight": "500", "fontDisplay": "swap", "src": [ "file:./assets/fonts/cormorant-garamond-latin-500-normal.woff2" ] },
+						{ "fontFamily": "Cormorant Garamond", "fontStyle": "italic", "fontWeight": "400", "fontDisplay": "swap", "src": [ "file:./assets/fonts/cormorant-garamond-latin-400-italic.woff2" ] }
+					]
+				},
+				{
+					"name": "Jost",
+					"slug": "jost",
+					"fontFamily": "Jost, \"Helvetica Neue\", Arial, sans-serif",
+					"fontFace": [
+						{ "fontFamily": "Jost", "fontStyle": "normal", "fontWeight": "300", "fontDisplay": "swap", "src": [ "file:./assets/fonts/jost-latin-300-normal.woff2" ] },
+						{ "fontFamily": "Jost", "fontStyle": "normal", "fontWeight": "400", "fontDisplay": "swap", "src": [ "file:./assets/fonts/jost-latin-400-normal.woff2" ] },
+						{ "fontFamily": "Jost", "fontStyle": "normal", "fontWeight": "500", "fontDisplay": "swap", "src": [ "file:./assets/fonts/jost-latin-500-normal.woff2" ] }
+					]
+				}
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|base",
+			"text": "var:preset|color|contrast"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|jost",
+			"fontWeight": "300",
+			"fontSize": "1.0625rem",
+			"lineHeight": "1.7"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|cormorant",
+					"fontWeight": "400",
+					"lineHeight": "1.15",
+					"letterSpacing": "0"
+				}
+			},
+			"link": {
+				"color": { "text": "var:preset|color|contrast" },
+				":hover": { "color": { "text": "var:preset|color|accent-1" } }
+			},
+			"button": {
+				"color": {
+					"background": "var:preset|color|contrast",
+					"text": "var:preset|color|base"
+				},
+				"border": { "radius": "0px" },
+				"typography": {
+					"fontFamily": "var:preset|font-family|jost",
+					"fontSize": "0.8125rem",
+					"fontWeight": "500",
+					"letterSpacing": "0.18em",
+					"textTransform": "uppercase"
+				},
+				"spacing": {
+					"padding": { "top": "1rem", "bottom": "1rem", "left": "2.25rem", "right": "2.25rem" }
+				},
+				":hover": {
+					"color": {
+						"background": "var:preset|color|accent-1",
+						"text": "var:preset|color|base"
+					}
+				}
+			}
+		}
+	}
+}
